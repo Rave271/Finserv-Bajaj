@@ -1,0 +1,13 @@
+{
+  "name": "bfhl-api",
+  "version": "1.0.0",
+  "description": "BFHL REST API implementation",
+  "main": "api/index.js",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "serverless-http": "^3.2.0"
+  }
+}
